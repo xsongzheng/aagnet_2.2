@@ -1,0 +1,15 @@
+2026-01-08 15:54:43,447 INFO    MainThread:18988 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_setup.py:_flush():80] Configure stats pid to 18988
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_setup.py:_flush():80] Loading settings from C:\Users\admin\.config\wandb\settings
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_setup.py:_flush():80] Loading settings from F:\vscode\project\AAGNet-main\wandb\settings
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_init.py:setup_run_log_directory():714] Logging user logs to F:\vscode\project\AAGNet-main\wandb\offline-run-20260108_155443-yfdzfyvn\logs\debug.log
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to F:\vscode\project\AAGNet-main\wandb\offline-run-20260108_155443-yfdzfyvn\logs\debug-internal.log
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_init.py:init():841] calling init triggers
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'edge_attr_dim': 12, 'node_attr_dim': 10, 'edge_attr_emb': 64, 'node_attr_emb': 64, 'edge_grid_dim': 0, 'node_grid_dim': 7, 'edge_grid_emb': 0, 'node_grid_emb': 64, 'num_layers': 3, 'delta': 2, 'mlp_ratio': 2, 'drop': 0.25, 'drop_path': 0.25, 'head_hidden_dim': 64, 'conv_on_edge': False, 'use_uv_gird': True, 'use_edge_attr': True, 'use_face_attr': True, 'seed': 42, 'device': 'cuda', 'architecture': 'AAGNetGraphEncoder', 'dataset_type': 'full', 'dataset': '../traning_data/data2', 'epochs': 100, 'lr': 0.01, 'weight_decay': 0.01, 'batch_size': 256, 'ema_decay_per_epoch': 0.5, 'seg_a': 1.0, 'inst_a': 1.0, 'bottom_a': 1.0, '_wandb': {}}
+2026-01-08 15:54:43,448 INFO    MainThread:18988 [wandb_init.py:init():889] starting backend
+2026-01-08 15:54:47,841 INFO    MainThread:18988 [wandb_init.py:init():892] sending inform_init request
+2026-01-08 15:54:47,894 INFO    MainThread:18988 [wandb_init.py:init():900] backend started and connected
+2026-01-08 15:54:47,897 INFO    MainThread:18988 [wandb_init.py:init():970] updated telemetry
+2026-01-08 15:54:47,900 INFO    MainThread:18988 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout

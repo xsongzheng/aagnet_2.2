@@ -1,0 +1,29 @@
+name: pyocc
+channels:
+  - pytorch
+  - dglteam/label/cu118
+  - nvidia
+  - lambouj
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.0.1
+  - pytorch-cuda=11.8
+  - dgl=1.1.0
+  - pythonocc-core=7.5.1
+  - occt=7.5.1
+  - occwl=2.0.2
+  - scipy
+  - numpy
+  - numba
+  - h5py
+  - scikit-learn
+  - pip
+  - pip:
+      - timm
+      - wandb
+      - torchmetrics
+      - torch-ema
+      - tqdm
+

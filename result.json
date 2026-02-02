@@ -1,0 +1,136 @@
+[
+    {
+        "feature_type": "rectangular_through_slot",
+        "faces": [
+            1,
+            4,
+            11,
+            17,
+            27,
+            43
+        ],
+        "bottom_faces": [
+            17,
+            27
+        ]
+    },
+    {
+        "feature_type": "rectangular_through_slot",
+        "faces": [
+            6,
+            13,
+            22
+        ],
+        "bottom_faces": [
+            13
+        ]
+    },
+    {
+        "feature_type": "round",
+        "faces": [
+            8,
+            10,
+            16,
+            20
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "rectangular_through_slot",
+        "faces": [
+            9,
+            36
+        ],
+        "bottom_faces": [
+            9
+        ]
+    },
+    {
+        "feature_type": "rectangular_through_slot",
+        "faces": [
+            12,
+            37
+        ],
+        "bottom_faces": [
+            12
+        ]
+    },
+    {
+        "feature_type": "round",
+        "faces": [
+            14,
+            19,
+            21,
+            48,
+            50
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "rectangular_through_slot",
+        "faces": [
+            15,
+            18,
+            49
+        ],
+        "bottom_faces": [
+            15,
+            18
+        ]
+    },
+    {
+        "feature_type": "h_circular_end_blind_slot",
+        "faces": [
+            24,
+            34,
+            35
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "through_hole",
+        "faces": [
+            25,
+            31,
+            39,
+            40,
+            41
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "round",
+        "faces": [
+            26,
+            42,
+            44
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "through_hole",
+        "faces": [
+            28,
+            45
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "through_hole",
+        "faces": [
+            29,
+            30,
+            32,
+            46,
+            47
+        ],
+        "bottom_faces": []
+    },
+    {
+        "feature_type": "round",
+        "faces": [
+            33
+        ],
+        "bottom_faces": []
+    }
+]
